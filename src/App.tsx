@@ -8,6 +8,7 @@ import { closeWord, currentLocation, go, openWord, useLocation, type Route } fro
 import { Today } from "./pages/Today";
 import { cue } from "./lib/sound";
 import { store, useStore } from "./store/store";
+import { initCloudSync, syncWithCloud } from "./store/sync";
 import { EntryView } from "./ui/EntryView";
 import { AmbienceController, AmbiencePicker } from "./ui/Ambience";
 import { Logo } from "./ui/Logo";
@@ -65,6 +66,8 @@ export default function App() {
     const next = dataset === "private" && priv ? priv : open;
     if (next && next !== atlas) {
       store.useDataset(next.id);
+      initCloudSync();
+      void syncWithCloud();
       setAtlas(next);
     }
   }, [dataset, open, priv, atlas]);

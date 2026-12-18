@@ -6,6 +6,7 @@ import { applySpellSetting } from "../store/session";
 import { isMastered } from "../store/srs";
 import { clearKnown, dayKey, exportBackup, importBackup, resetProgress, store, useStore, type Settings } from "../store/store";
 import { Heatmap } from "../ui/Heatmap";
+import { CloudSync } from "../ui/CloudSync";
 import { OfflinePacks } from "../ui/OfflinePacks";
 import { toast } from "../ui/Toast";
 import "../styles/me-extras.css";
@@ -285,6 +286,7 @@ export function Me({ privateAvailable }: { privateAvailable: boolean }) {
               </button>
             </div>
           )}
+          <CloudSync />
           <OfflinePacks />
         </section>
       </div>

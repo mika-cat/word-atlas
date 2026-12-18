@@ -539,3 +539,95 @@
     font-size: 11.5px;
   }
 }
+
+/* ---------- Multi-device Cloud Sync ---------- */
+
+.cloud-sync {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.cloud-sync-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 14px;
+  margin-bottom: 8px;
+}
+
+.cloud-sync-head .eyebrow {
+  margin: 0;
+}
+
+.cloud-sync-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--card-2);
+  color: var(--ink-3);
+  border: 1px solid var(--line);
+}
+
+.cloud-sync-badge.is-ok {
+  background: var(--sage-soft);
+  color: var(--sage-ink);
+  border-color: transparent;
+}
+
+.cloud-sync-badge.is-syncing {
+  color: var(--ochre);
+  border-color: color-mix(in oklab, var(--ochre) 50%, var(--line));
+}
+
+.cloud-sync-badge.is-error {
+  color: var(--terra);
+  border-color: color-mix(in oklab, var(--terra) 50%, var(--line));
+}
+
+.cloud-sync-input-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.cloud-sync-input {
+  flex: 1;
+  min-width: 0;
+  height: 38px;
+  padding: 0 12px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--line-strong);
+  background: var(--card-2);
+  color: var(--ink);
+  font: 500 13.5px/1 var(--mono);
+}
+
+.cloud-sync-input:focus {
+  outline: none;
+  border-color: var(--terra);
+}
+
+.cloud-sync-icon-btn {
+  padding: 0 10px;
+  min-height: 38px;
+  height: 38px;
+}
+
+.cloud-sync-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.cloud-sync-msg {
+  margin: 8px 0 0;
+  font-size: 12.5px;
+}
